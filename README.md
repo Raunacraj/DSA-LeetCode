@@ -15,7 +15,7 @@ I'm a Computer Science student learning DSA using Python and solving problems on
 ## 🛠️ Language & Platform
 
 - **Programming Language:** Python
-- **Practice Platform:** [LeetCode](https://leetcode.com/)
+- **Practice Platform:** https://leetcode.com/u/SCw3VyBtcK/
 - **Code Repository:** GitHub
 
 ## 📚 Topics & Progress
